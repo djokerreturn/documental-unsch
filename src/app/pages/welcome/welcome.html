@@ -1,0 +1,123 @@
+<form [formGroup]="filtersForm" (ngSubmit)="applyFilters()">
+  <section
+    class="relative mb-5 flex min-h-56.25 items-center justify-center overflow-hidden rounded-md bg-[url('/img/images.jpeg')] bg-cover bg-center bg-no-repeat bg-black/70 px-5 py-8 text-center text-white bg-blend-darken"
+  >
+    <div class="relative z-10 w-full max-w-7xl rounded-md p-5">
+      <h1 class="mb-3 text-xl font-extrabold uppercase md:text-2xl">
+        Documentos emitidos por la Universidad Nacional de San Cristóbal de Huamanga
+      </h1>
+
+      <p class="mb-5 text-sm leading-relaxed">
+        En cumplimiento a la RESOLUCIÓN RECTORAL N° 266-2021-UNSCH-R y en marco del Texto Único
+        Ordenado de la Ley N° 27806, Ley de Transparencia de acceso a la Información Pública,
+        aprobado por Decreto Supremo N° 021-2019-JUS, y sus Reglamentos aprobado por Decreto
+        Supremo N° 072-2003-PCM.
+      </p>
+
+      <div class="mx-auto flex max-w-3xl flex-col gap-2 sm:flex-row">
+        <input
+          id="document-search"
+          pInputText
+          type="search"
+          formControlName="query"
+          placeholder="N.º de resolución, asunto, tipo o unidad orgánica"
+          aria-label="Buscar documentos"
+          class="w-full rounded-md! bg-white! px-3! py-3! text-sm! text-gray-700!"
+        />
+        <p-button
+          type="submit"
+          label="Buscar"
+          icon="pi pi-search"
+          styleClass="w-full sm:w-auto"
+        />
+      </div>
+
+      <p class="mt-2 text-xs text-gray-200">
+        Busca por número, descripción, tipo, unidad o fecha. Las palabras pueden estar en
+        cualquier orden y no es necesario escribir las tildes.
+      </p>
+    </div>
+  </section>
+
+  <section
+    class="mb-6 rounded-md border border-gray-200 bg-white p-5 shadow-sm"
+    aria-label="Filtros de documentos"
+  >
+    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="flex flex-col gap-1.5">
+        <label for="document-type" class="text-xs font-bold text-gray-600">Tipo</label>
+        <p-select
+          inputId="document-type"
+          formControlName="type"
+          [options]="typeOptions"
+          optionLabel="label"
+          optionValue="value"
+          placeholder="Todos los tipos"
+          styleClass="w-full"
+          [showClear]="true"
+          ariaLabel="Filtrar por tipo de documento"
+        />
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <label for="document-year" class="text-xs font-bold text-gray-600">Año</label>
+        <p-select
+          inputId="document-year"
+          formControlName="year"
+          [options]="yearOptions"
+          optionLabel="label"
+          optionValue="value"
+          placeholder="Todos los años"
+          styleClass="w-full"
+          [showClear]="true"
+          ariaLabel="Filtrar por año de emisión"
+        />
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <label for="document-from-date" class="text-xs font-bold text-gray-600">Desde</label>
+        <p-datepicker
+          inputId="document-from-date"
+          formControlName="fromDate"
+          dateFormat="dd/mm/yy"
+          placeholder="Fecha inicial"
+          [showIcon]="true"
+          [showClear]="true"
+          [readonlyInput]="true"
+          [maxDate]="filtersForm.controls.toDate.value"
+          styleClass="w-full"
+          ariaLabel="Filtrar desde la fecha"
+        />
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <label for="document-to-date" class="text-xs font-bold text-gray-600">Hasta</label>
+        <p-datepicker
+          inputId="document-to-date"
+          formControlName="toDate"
+          dateFormat="dd/mm/yy"
+          placeholder="Fecha final"
+          [showIcon]="true"
+          [showClear]="true"
+          [readonlyInput]="true"
+          [minDate]="filtersForm.controls.fromDate.value"
+          styleClass="w-full"
+          ariaLabel="Filtrar hasta la fecha"
+        />
+      </div>
+    </div>
+
+    <div class="mt-4 flex justify-end">
+      <p-button
+        type="button"
+        label="Limpiar filtros"
+        icon="pi pi-filter-slash"
+        severity="secondary"
+        [outlined]="true"
+        (onClick)="clearFilters()"
+      />
+    </div>
+  </section>
+</form>
+
+<app-document-list [criteria]="criteria" />

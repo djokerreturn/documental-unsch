@@ -1,0 +1,14 @@
+/* You can add global styles to this file, and also import other style files */
+
+@import 'tailwindcss';
+@import "@openng/icons/openng-icons.css";
+
+:root {
+  color-scheme: light;
+}
+
+@theme {
+  --color-branch: #600100;
+  --color-tahiti: #3ab7bf;
+  --color-bermuda: #78dcca;
+}

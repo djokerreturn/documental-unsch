@@ -1,0 +1,153 @@
+<section class="rounded-md border border-gray-200 bg-white shadow-sm" aria-labelledby="documents-heading">
+    <div class="flex flex-wrap items-end justify-between gap-3 p-5">
+        <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-red-900">Repositorio público</p>
+            <h2 id="documents-heading" class="mt-1 text-xl font-bold text-gray-800">
+                Documentos institucionales
+            </h2>
+        </div>
+        <span class="text-sm text-gray-600">{{ filteredDocuments.length }} documentos</span>
+    </div>
+
+    <div class="overflow-x-auto">
+        <table class="w-full min-w-237.5 border-collapse text-left">
+            <thead class="bg-gray-50">
+                <tr>
+                    <th class="px-4 py-3 text-xs font-bold uppercase tracking-wide text-gray-600" scope="col">
+                        N.º documento
+                    </th>
+                    <th class="px-4 py-3 text-xs font-bold uppercase tracking-wide text-gray-600" scope="col">
+                        Fecha de emisión
+                    </th>
+                    <th class="px-4 py-3 text-xs font-bold uppercase tracking-wide text-gray-600" scope="col">
+                        Tipo de documento
+                    </th>
+                    <th class="px-4 py-3 text-xs font-bold uppercase tracking-wide text-gray-600" scope="col">
+                        Unidad orgánica
+                    </th>
+                    <th class="px-4 py-3 text-xs font-bold uppercase tracking-wide text-gray-600" scope="col">
+                        Descripción
+                    </th>
+                    <th class="px-4 py-3 text-xs font-bold uppercase tracking-wide text-gray-600" scope="col">
+                        PDF
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (document of pagedDocuments; track document.number) {
+                <tr class="border-t border-gray-100 hover:bg-gray-50">
+                    <td class="whitespace-nowrap px-4 py-4 text-sm font-semibold text-red-900">
+                        {{ document.number }}
+                    </td>
+                    <td class="whitespace-nowrap px-4 py-4 text-sm text-gray-700">
+                        {{ document.issueDate }}
+                    </td>
+                    <td class="px-4 py-4 text-sm text-gray-700">{{ document.type }}</td>
+                    <td class="px-4 py-4 text-sm text-gray-700">{{ document.department }}</td>
+                    <td class="min-w-55 px-4 py-4 text-sm leading-relaxed text-gray-600">
+                        {{ document.description }}
+                    </td>
+                    <td class="whitespace-nowrap px-4 py-4 text-sm">
+                        @if (document.pdfUrl) {
+                        <button type="button" class="font-semibold text-red-900 hover:underline"
+                            (click)="openPdf(document)"
+                            [attr.aria-label]="'Visualizar PDF de ' + document.number">
+                            Ver PDF
+                        </button>
+                        } @else {
+                        <span class="text-gray-400">No disponible</span>
+                        }
+                    </td>
+                </tr>
+                } @empty {
+                <tr>
+                    <td class="px-4 py-12 text-center" colspan="6">
+                        <strong class="block text-sm font-semibold text-gray-800">
+                            No encontramos documentos
+                        </strong>
+                        <span class="mt-1 block text-sm text-gray-500">
+                            Prueba con otros términos o cambia los filtros.
+                        </span>
+                    </td>
+                </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <nav class="flex flex-col gap-3 border-t border-gray-200 px-4 py-3 text-sm text-gray-600 sm:flex-row sm:items-center sm:justify-between"
+        aria-label="Paginación de documentos">
+        <span>
+            Mostrando {{ firstVisibleDocument }}–{{ lastVisibleDocument }} de {{ filteredDocuments.length }}
+        </span>
+        <div class="flex flex-wrap items-center justify-end gap-1">
+            <label class="mr-2 flex items-center gap-2 text-xs">
+                Filas por página
+                <select class="h-8 rounded border border-gray-300 bg-white px-2 text-sm" aria-label="Filas por página"
+                    [value]="pageSize" (change)="onPageSizeChange($event)">
+                    @for (size of pageSizes; track size) {
+                    <option [value]="size">{{ size }}</option>
+                    }
+                </select>
+            </label>
+            <button
+                class="h-8 min-w-8 rounded border border-gray-300 px-2 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-40"
+                type="button" aria-label="Página anterior" [disabled]="currentPage === 1"
+                (click)="goToPage(currentPage - 1)">
+                ‹
+            </button>
+            @if (pageNumbers[0] > 1) {
+            <span class="px-1 text-gray-500" aria-hidden="true">...</span>
+            }
+            @for (page of pageNumbers; track page) {
+            <button class="h-8 min-w-8 rounded border px-2" [class.border-red-900]="currentPage === page"
+                [class.bg-red-900]="currentPage === page" [class.text-white]="currentPage === page"
+                [class.border-gray-300]="currentPage !== page" [class.hover:bg-gray-50]="currentPage !== page"
+                type="button" [attr.aria-label]="'Página ' + page"
+                [attr.aria-current]="currentPage === page ? 'page' : null" (click)="goToPage(page)">
+                {{ page }}
+            </button>
+            }
+            @if (pageNumbers[pageNumbers.length - 1] < totalPages) {
+            <span class="px-1 text-gray-500" aria-hidden="true">...</span>
+            }
+            <button
+                class="h-8 min-w-8 rounded border border-gray-300 px-2 hover:bg-gray-50 disabled:cursor-not-allowed disabled:opacity-40"
+                type="button" aria-label="Página siguiente" [disabled]="currentPage === totalPages"
+                (click)="goToPage(currentPage + 1)">
+                ›
+            </button>
+        </div>
+    </nav>
+
+    <p class="px-5 pb-4 text-xs text-gray-500">
+        Datos demostrativos. Los documentos oficiales se incorporarán próximamente.
+    </p>
+</section>
+
+<p-dialog
+    [header]="selectedDocument ? selectedDocument.number + '.pdf' : 'Vista previa del documento'"
+    [(visible)]="pdfDialogVisible"
+    [modal]="true"
+    [dismissableMask]="true"
+    [closeOnEscape]="true"
+    [draggable]="false"
+    [resizable]="false"
+    [breakpoints]="{ '960px': '92vw', '640px': '96vw' }"
+    [style]="{ width: 'min(900px, 96vw)' }"
+    [contentStyle]="{ padding: '0' }"
+    (onHide)="closePdfDialog()"
+>
+    @if (selectedDocument; as document) {
+    <div class="border-b border-slate-200 bg-white px-4 py-2 text-xs text-slate-600">
+        {{ document.type }} · {{ document.issueDate }}
+    </div>
+    @if (selectedPdfUrl) {
+    <iframe
+        class="block h-[70vh] min-h-90 max-h-[75vh] w-full border-0 bg-slate-100 max-sm:h-[65vh]"
+        [src]="selectedPdfUrl"
+        [title]="'Vista previa del documento ' + document.number"
+    ></iframe>
+    }
+    }
+</p-dialog>

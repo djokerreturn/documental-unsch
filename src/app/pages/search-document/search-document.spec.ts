@@ -8,11 +8,17 @@ import {
 } from '@angular/router';
 import { BehaviorSubject } from 'rxjs';
 import { SearchDocument } from './search-document';
+import { MessageService } from '@openng/optimus-ui/api';
+import { DOCUMENTS } from '../../document.model';
 
 describe('SearchDocument', () => {
   let component: SearchDocument;
   let fixture: ComponentFixture<SearchDocument>;
   let routeParams: BehaviorSubject<ParamMap>;
+
+  afterEach(() => {
+    vi.useRealTimers();
+  });
 
   beforeEach(async () => {
     routeParams = new BehaviorSubject(convertToParamMap({}));
@@ -20,6 +26,7 @@ describe('SearchDocument', () => {
       imports: [SearchDocument],
       providers: [
         provideRouter([]),
+        MessageService,
         {
           provide: ActivatedRoute,
           useValue: { paramMap: routeParams.asObservable() },
@@ -36,20 +43,24 @@ describe('SearchDocument', () => {
     expect(component).toBeTruthy();
   });
 
-  it('should navigate to the matching document regardless of code casing and separators', () => {
+  it('should navigate to the matching document regardless of code casing and separators', async () => {
+    vi.useFakeTimers();
     const router = TestBed.inject(Router);
     const navigate = vi.spyOn(router, 'navigate').mockResolvedValue(true);
     const compiled = fixture.nativeElement as HTMLElement;
     const input = compiled.querySelector<HTMLInputElement>('#document-number')!;
-    input.value = 'rr 0123 2026 unsch';
+    const documentNumber = DOCUMENTS[0].number;
+    input.value = documentNumber.toLowerCase().replace(/-/g, ' ');
     input.dispatchEvent(new Event('input'));
     fixture.detectChanges();
 
     compiled.querySelector('form')!.dispatchEvent(
       new Event('submit', { bubbles: true, cancelable: true }),
     );
+    await vi.advanceTimersByTimeAsync(2000);
+    await vi.advanceTimersByTimeAsync(1200);
 
-    expect(navigate).toHaveBeenCalledWith(['/ver-documento', 'RR-0123-2026-UNSCH'], {
+    expect(navigate).toHaveBeenCalledWith(['/ver-documento', documentNumber], {
       state: { documentFound: true },
     });
   });
@@ -67,7 +78,33 @@ describe('SearchDocument', () => {
     ).toContain('RR%20CODE%20123');
   });
 
-  it('should show a helpful message when the document number is not found', () => {
+  it('should show the QR hint only while the search value matches the route code', () => {
+    routeParams.next(convertToParamMap({ number: 'RR-0123-2026-UNSCH' }));
+    fixture.detectChanges();
+
+    const compiled = fixture.nativeElement as HTMLElement;
+    expect(compiled.querySelector('[role="status"]')?.textContent).toContain(
+      'Código recibido desde el QR',
+    );
+
+    const input = compiled.querySelector<HTMLInputElement>('#document-number')!;
+    input.value = 'OTRO-CODIGO';
+    input.dispatchEvent(new Event('input'));
+    fixture.detectChanges();
+
+    expect(compiled.querySelector('[role="status"]')).toBeNull();
+
+    input.value = 'rr 0123 2026 unsch';
+    input.dispatchEvent(new Event('input'));
+    fixture.detectChanges();
+
+    expect(compiled.querySelector('[role="status"]')?.textContent).toContain(
+      'Código recibido desde el QR',
+    );
+  });
+
+  it('should show a helpful message when the document number is not found', async () => {
+    vi.useFakeTimers();
     const router = TestBed.inject(Router);
     const navigate = vi.spyOn(router, 'navigate').mockResolvedValue(true);
     const compiled = fixture.nativeElement as HTMLElement;
@@ -79,6 +116,7 @@ describe('SearchDocument', () => {
     compiled.querySelector('form')!.dispatchEvent(
       new Event('submit', { bubbles: true, cancelable: true }),
     );
+    await vi.advanceTimersByTimeAsync(2000);
     fixture.detectChanges();
 
     expect(navigate).not.toHaveBeenCalled();

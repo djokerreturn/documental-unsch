@@ -15,7 +15,287 @@ export interface DocumentFilters {
   toDate: Date | null;
 }
 
-export const DOCUMENTS : DocumentRecord[] = [
+export const DOCUMENTS: DocumentRecord[] = [
+  {
+    "number": "CONSTANCIA-025-2026-UNSCH-FCSA-D",
+    "issueDate": "24/03/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia que acredita al Prof. Víctor Alexander PALOMINO VARGAS como asesor de tesis de 17 trabajos durante el periodo 2022-2024.",
+    "pdfUrl": "/documentos/CONSTANCIA-025-2026-UNSCH-FCSA-D.pdf"
+  },
+  {
+    "number": "CONSTANCIA-09-2026-UNSCH-FCSA",
+    "issueDate": "16/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis del docente Roaldo Pino Anaya.",
+    "pdfUrl": "/documentos/CONSTANCIA-09-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-05-2026-UNSCH-FCSA",
+    "issueDate": "14/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como asesora de tesis de la docente Patricia Bustamante Quispe.",
+    "pdfUrl": "/documentos/CONSTANCIA-05-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-06-2026-UNSCH-FCSA",
+    "issueDate": "14/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis de la docente Patricia Bustamante Quispe.",
+    "pdfUrl": "/documentos/CONSTANCIA-06-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-07-2026-UNSCH-FCSA",
+    "issueDate": "14/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones temporales asignadas a la docente Patricia Bustamante Quispe.",
+    "pdfUrl": "/documentos/CONSTANCIA-07-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-08-2026-UNSCH-FCSA",
+    "issueDate": "16/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como asesor de tesis del docente Roaldo Pino Anaya.",
+    "pdfUrl": "/documentos/CONSTANCIA-08-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-10-2026-UNSCH-FCSA",
+    "issueDate": "16/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones temporales asignadas al docente Roaldo Pino Anaya.",
+    "pdfUrl": "/documentos/CONSTANCIA-10-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-017-2026-UNSCH-FCSA",
+    "issueDate": "12/03/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como asesora de tesis de la docente Edda Sánchez Huamaní.",
+    "pdfUrl": "/documentos/CONSTANCIA-017-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-018-2026-UNSCH-FCSA",
+    "issueDate": "12/03/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis de la docente Edda Sánchez Huamaní.",
+    "pdfUrl": "/documentos/CONSTANCIA-018-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-019-2026-UNSCH-FCSA",
+    "issueDate": "12/03/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones temporales asignadas a la docente Edda Sánchez Huamaní.",
+    "pdfUrl": "/documentos/CONSTANCIA-019-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-026-2026-UNSCH-FCSA",
+    "issueDate": "24/03/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis del docente Víctor Alexander Palomino Vargas durante el periodo 2022-2024.",
+    "pdfUrl": "/documentos/CONSTANCIA-026-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-031-2026-UNSCH-FCSA",
+    "issueDate": "24/03/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones especiales asignadas al docente Víctor Alexander Palomino Vargas durante el periodo 2022-2024.",
+    "pdfUrl": "/documentos/CONSTANCIA-031-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-032-2026-UNSCH-FCSA",
+    "issueDate": "01/04/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis del docente Osmar Héctor Huaraca Cárdenas durante el periodo 2022-2024.",
+    "pdfUrl": "/documentos/CONSTANCIA-032-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-033-2026-UNSCH-FCSA",
+    "issueDate": "01/04/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones permanentes asignadas al docente Osmar Héctor Huaraca Cárdenas.",
+    "pdfUrl": "/documentos/CONSTANCIA-033-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-034-2026-UNSCH-FCSA",
+    "issueDate": "06/04/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis del docente Osmar Héctor Huaraca Cárdenas durante el periodo 2025.",
+    "pdfUrl": "/documentos/CONSTANCIA-034-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-035-2026-UNSCH-FCSA",
+    "issueDate": "06/04/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como asesor de tesis del docente Osmar Héctor Huaraca Cárdenas durante el periodo 2025.",
+    "pdfUrl": "/documentos/CONSTANCIA-035-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-036-2026-UNSCH-FCSA",
+    "issueDate": "10/04/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis del docente Oriol Marciano Chuchón Gómez durante el periodo 2019-2025.",
+    "pdfUrl": "/documentos/CONSTANCIA-036-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-037-2026-UNSCH-FCSA",
+    "issueDate": "10/04/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como asesor de tesis del docente Oriol Marciano Chuchón Gómez durante el periodo 2019-2025.",
+    "pdfUrl": "/documentos/CONSTANCIA-037-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-038-2026-UNSCH-FCSA",
+    "issueDate": "10/04/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones permanentes asignadas al docente Oriol Marciano Chuchón Gómez durante el periodo 2019-2025.",
+    "pdfUrl": "/documentos/CONSTANCIA-038-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-039-2026-UNSCH-FCSA",
+    "issueDate": "10/04/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones temporales asignadas al docente Oriol Marciano Chuchón Gómez durante el periodo 2019-2025.",
+    "pdfUrl": "/documentos/CONSTANCIA-039-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-060-2026-UNSCH-FCSA",
+    "issueDate": "27/11/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisión especial asignada a la docente Gabriela Bellido Mujica.",
+    "pdfUrl": "/documentos/CONSTANCIA-060-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-056-2026-UNSCH-FCSA",
+    "issueDate": "25/09/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como asesora de tesis de la docente Angélica Ramírez Espinoza.",
+    "pdfUrl": "/documentos/CONSTANCIA-056-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-058-2026-UNSCH-FCSA",
+    "issueDate": "20/10/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como asesor de tesis del docente Hugo Ayala Prado.",
+    "pdfUrl": "/documentos/CONSTANCIA-058-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-055-2026-UNSCH-FCSA",
+    "issueDate": "25/09/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis de la docente Angélica Ramírez Espinoza.",
+    "pdfUrl": "/documentos/CONSTANCIA-055-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-051-2026-UNSCH-FCSA",
+    "issueDate": "11/08/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones y encargaturas asignadas a la docente Maricela López Sierralta.",
+    "pdfUrl": "/documentos/CONSTANCIA-051-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-052-2026-UNSCH-FCSA",
+    "issueDate": "12/08/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como asesora de tesis de la docente Maricela López Sierralta.",
+    "pdfUrl": "/documentos/CONSTANCIA-052-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-053-2026-UNSCH-FCSA",
+    "issueDate": "12/08/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis de la docente Maricela López Sierralta.",
+    "pdfUrl": "/documentos/CONSTANCIA-053-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-054-2026-UNSCH-FCSA",
+    "issueDate": "27/11/2026",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de trabajo sobre prácticas profesionales realizadas por el Sr. Juan Ignacio Ibañez.",
+    "pdfUrl": "/documentos/CERTIFICADO-054-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-059-2026-UNSCH-FCSA",
+    "issueDate": "25/11/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas (jurado, comisión revisora y dirección) al docente Jorge Alberto Rodríguez Rivas.",
+    "pdfUrl": "/documentos/CONSTANCIA-059-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-050-2026-UNSCH-FCSA",
+    "issueDate": "16/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre el cargo de Director de la Unidad de Calidad Académica asumido por el docente Arturo Morales Silvestre.",
+    "pdfUrl": "/documentos/CONSTANCIA-050-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-024-2026-UNSCH-FCSA",
+    "issueDate": "18/03/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre pasantía realizada por la docente Edda Milagros Sánchez Huamaní en la sección de Embriología de la UNMSM.",
+    "pdfUrl": "/documentos/CONSTANCIA-024-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-03-2026-UNSCH-FCSA",
+    "issueDate": "08/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones temporales asignadas a la docente Melchora Jacqueline Avalos Mamani.",
+    "pdfUrl": "/documentos/CONSTANCIA-03-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-02-2026-UNSCH-FCSA",
+    "issueDate": "08/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como asesora de tesis de la docente Melchora Jacqueline Avalos Mamani.",
+    "pdfUrl": "/documentos/CONSTANCIA-02-2026-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CONSTANCIA-01-2026-UNSCH-FCSA",
+    "issueDate": "08/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de tesis de la docente Melchora Jacqueline Avalos Mamani.",
+    "pdfUrl": "/documentos/CONSTANCIA-01-2026-UNSCH-FCSA-5.pdf"
+  },
+  {
+    "number": "CONSTANCIA-04-2026-UNSCH-FCSA",
+    "issueDate": "08/01/2026",
+    "type": "CONSTANCIA",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Constancia sobre comisiones asignadas como jurado de concurso de plazas docentes de la docente Melchora Jacqueline Avalos Mamani.",
+    "pdfUrl": "/documentos/CONSTANCIA-04-2026-UNSCH-FCSA-6.pdf"
+  },
   {
     "number": "R.D. 444-2026-UNSCH-DIGA",
     "issueDate": "03/12/2026",

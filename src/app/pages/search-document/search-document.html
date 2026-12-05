@@ -49,6 +49,14 @@
 
       <form [formGroup]="searchForm" (ngSubmit)="searchDocument()">
 
+        @if (isRouteDocumentNumberInSearch) {
+        <div class="mb-3 flex items-start gap-2 rounded-md border border-blue-200 bg-blue-50 px-4 py-3 text-sm text-blue-800"
+          role="status">
+          <i class="pi pi-qrcode mt-0.5" aria-hidden="true"></i>
+          <span>Código recibido desde el QR. Presiona “Verificar documento” para continuar.</span>
+        </div>
+        }
+
         <!-- LABEL -->
         <label id="registration-label" for="document-number" class="mb-2 block text-base font-bold text-slate-700">
           Código de registro

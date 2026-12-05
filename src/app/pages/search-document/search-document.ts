@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { ChangeDetectorRef, Component, inject } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
@@ -17,6 +17,7 @@ export class SearchDocument {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private messageService = inject(MessageService);
+  private readonly changeDetectorRef = inject(ChangeDetectorRef);
   protected loading = false;
 
   protected readonly searchForm = new FormGroup({
@@ -24,12 +25,24 @@ export class SearchDocument {
   });
   protected readonly examples = DOCUMENTS.slice(0, 3).map((document) => document.number);
   protected feedback: { type: 'error'; message: string } | null = null;
+  protected routeDocumentNumber: string | null = null;
 
   constructor() {
     this.route.paramMap.pipe(takeUntilDestroyed()).subscribe((params) => {
-      this.searchForm.controls.number.setValue(params.get('number') ?? '');
+      const routeNumber = params.get('number')?.trim() || null;
+      this.routeDocumentNumber = routeNumber;
+      this.searchForm.controls.number.setValue(routeNumber ?? '');
       this.feedback = null;
     });
+  }
+
+  protected get isRouteDocumentNumberInSearch(): boolean {
+    if (!this.routeDocumentNumber) return false;
+
+    const enteredNumber = this.searchForm.controls.number.value.trim();
+    if (!enteredNumber) return false;
+
+    return this.normalizeNumber(enteredNumber) === this.normalizeNumber(this.routeDocumentNumber);
   }
 
   protected searchDocument(): void {
@@ -47,39 +60,43 @@ export class SearchDocument {
 
     this.loading = true;
     this.feedback = null;
+    this.changeDetectorRef.markForCheck(); // Refresca el spinner de inmediato
 
+    // Simulamos la latencia del backend (500ms a 1000ms)
     const delay = Math.floor(Math.random() * 501) + 500;
 
     setTimeout(() => {
       const normalizedNumber = this.normalizeNumber(enteredNumber);
 
-      const document = DOCUMENTS.find(
+      const foundDocument = DOCUMENTS.find(
         (item) => this.normalizeNumber(item.number) === normalizedNumber,
       );
 
       this.loading = false;
 
-      if (!document) {
+      if (!foundDocument) {
         this.feedback = {
           type: 'error',
           message: 'No encontramos ese documento. Verifica el código e inténtalo nuevamente.',
         };
+        this.changeDetectorRef.markForCheck(); // 🔑 Clave: avisa a Angular del cambio
         return;
       }
 
       this.messageService.add({
         severity: 'success',
         summary: 'Documento encontrado',
-        detail: `La resolución ${document.number} fue encontrada. Preparando visualización...`,
+        detail: `La resolución ${foundDocument.number} fue encontrada. Preparando visualización...`,
         life: 2500,
       });
+      this.changeDetectorRef.markForCheck();
 
+      // Pequeña espera extra antes de navegar para que se lea el mensaje
       setTimeout(() => {
-        void this.router.navigate(['/ver-documento', document.number], {
+        void this.router.navigate(['/ver-documento', foundDocument.number], {
           state: { documentFound: true },
         });
       }, 1200);
-
     }, delay);
   }
 

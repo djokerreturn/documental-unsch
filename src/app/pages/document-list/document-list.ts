@@ -1,4 +1,4 @@
-import { Component, inject, input } from '@angular/core';
+import { Component, inject, input, OnInit } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { DialogModule } from '@openng/optimus-ui/dialog';
 import { DocumentFilters, DocumentRecord, DOCUMENTS } from '../../document.model';
@@ -8,7 +8,7 @@ import { DocumentFilters, DocumentRecord, DOCUMENTS } from '../../document.model
   imports: [DialogModule],
   templateUrl: './document-list.html',
 })
-export class DocumentList {
+export class DocumentList implements OnInit {
   private readonly sanitizer = inject(DomSanitizer);
 
   readonly criteria = input<DocumentFilters>({
@@ -26,6 +26,38 @@ export class DocumentList {
   protected selectedPdfUrl: SafeResourceUrl | null = null;
   private readonly documents = DOCUMENTS;
   private previousCriteria = '';
+
+  ngOnInit(): void {
+    // ordenar los documentos por fecha de emisión en orden descendente
+    this.sortDocumentsByDate();
+  }
+
+  sortDocumentsByDate(): void {
+    this.documents.sort((a, b) => {
+      const timeA = this.parseDateToTimestamp(a.issueDate);
+      const timeB = this.parseDateToTimestamp(b.issueDate);
+      
+      // Orden descendente (más reciente primero)
+      return timeB - timeA; 
+    });
+  }
+
+   private parseDateToTimestamp(dateStr: string | null): number {
+    if (!dateStr) return 0; // Si es null, va al final de la lista
+    
+    // Separamos "DD/MM/YYYY"
+    const parts = dateStr.split('/');
+    if (parts.length === 3) {
+      const day = parseInt(parts[0], 10);
+      const month = parseInt(parts[1], 10) - 1; // En JS los meses van de 0 a 11
+      const year = parseInt(parts[2], 10);
+      
+      // Retornamos el timestamp numérico
+      return new Date(year, month, day).getTime();
+    }
+    
+    return 0; // Fallback en caso de formato extraño
+  }
 
   protected get filteredDocuments(): DocumentRecord[] {
     const filters = this.criteria();

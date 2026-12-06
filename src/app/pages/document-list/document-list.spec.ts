@@ -1,10 +1,15 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import { afterEach, vi } from 'vitest';
 import { DocumentList } from './document-list';
 
 describe('DocumentList', () => {
   let component: DocumentList;
   let fixture: ComponentFixture<DocumentList>;
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
@@ -50,5 +55,25 @@ describe('DocumentList', () => {
 
     expect(pageNumbers).toEqual(['5', '6', '7', '8', '9']);
     expect(ellipses.length).toBe(2);
+  });
+
+  it('should show a message when the PDF is missing', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue({ ok: false, status: 404 } as Response),
+    );
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    (fixture.nativeElement as HTMLElement)
+      .querySelector<HTMLButtonElement>('button[aria-label^="Visualizar PDF de "]')!
+      .click();
+    await fixture.whenStable();
+    await Promise.resolve();
+    fixture.detectChanges();
+
+    const dialog = document.body.querySelector('[role="dialog"]');
+    expect(dialog?.querySelector('iframe')).toBeNull();
+    expect(dialog?.textContent).toContain('No se encontró el archivo PDF solicitado.');
   });
 });

@@ -142,12 +142,25 @@
     <div class="border-b border-slate-200 bg-white px-4 py-2 text-xs text-slate-600">
         {{ document.type }} · {{ document.issueDate }}
     </div>
-    @if (selectedPdfUrl) {
+    @if (selectedPdfAvailability === 'available' && selectedPdfUrl) {
     <iframe
         class="block h-[70vh] min-h-90 max-h-[75vh] w-full border-0 bg-slate-100 max-sm:h-[65vh]"
         [src]="selectedPdfUrl"
         [title]="'Vista previa del documento ' + document.number"
     ></iframe>
+    } @else if (selectedPdfAvailability === 'checking') {
+    <p class="px-5 py-10 text-center text-sm text-slate-600" role="status">
+        Verificando la disponibilidad del PDF...
+    </p>
+    } @else {
+    <div class="px-5 py-10 text-center" role="status">
+        <p class="font-semibold text-slate-700">
+            {{ selectedPdfAvailability === 'missing' ? 'PDF no disponible' : 'No se pudo verificar el PDF' }}
+        </p>
+        <p class="mt-2 text-sm text-slate-500">
+            {{ selectedPdfAvailability === 'missing' ? 'No se encontró el archivo PDF solicitado.' : 'Intente nuevamente más tarde.' }}
+        </p>
+    </div>
     }
     }
 </p-dialog>

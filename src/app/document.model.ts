@@ -17,6 +17,1342 @@ export interface DocumentFilters {
 
 export const DOCUMENTS: DocumentRecord[] = [
   {
+    "number": "0531125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0531125ICLECE.pdf"
+  },
+  {
+    "number": "0541125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0541125ICLECE.pdf"
+  },
+  {
+    "number": "0551125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0551125ICLECE.pdf"
+  },
+  {
+    "number": "0561125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0561125ICLECE.pdf"
+  },
+  {
+    "number": "0571125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0571125ICLECE.pdf"
+  },
+  {
+    "number": "0581125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0581125ICLECE.pdf"
+  },
+  {
+    "number": "0591125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0591125ICLECE.pdf"
+  },
+  {
+    "number": "0601125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0601125ICLECE.pdf"
+  },
+  {
+    "number": "0611125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0611125ICLECE.pdf"
+  },
+  {
+    "number": "0621125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0621125ICLECE.pdf"
+  },
+  {
+    "number": "0011125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0011125ICLECE.pdf"
+  },
+  {
+    "number": "0021125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0021125ICLECE.pdf"
+  },
+  {
+    "number": "0031125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0031125ICLECE.pdf"
+  },
+  {
+    "number": "0041125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0041125ICLECE.pdf"
+  },
+  {
+    "number": "0051125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0051125ICLECE.pdf"
+  },
+  {
+    "number": "0061125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0061125ICLECE.pdf"
+  },
+  {
+    "number": "0071125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0071125ICLECE.pdf"
+  },
+  {
+    "number": "0081125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0081125ICLECE.pdf"
+  },
+  {
+    "number": "0091125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0091125ICLECE.pdf"
+  },
+  {
+    "number": "0101125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0101125ICLECE.pdf"
+  },
+  {
+    "number": "0111125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0111125ICLECE.pdf"
+  },
+  {
+    "number": "0121125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0121125ICLECE.pdf"
+  },
+  {
+    "number": "0131125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0131125ICLECE.pdf"
+  },
+  {
+    "number": "0141125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0141125ICLECE.pdf"
+  },
+  {
+    "number": "0151125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0151125ICLECE.pdf"
+  },
+  {
+    "number": "0161125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0161125ICLECE.pdf"
+  },
+  {
+    "number": "0171125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0171125ICLECE.pdf"
+  },
+  {
+    "number": "0181125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0181125ICLECE.pdf"
+  },
+  {
+    "number": "0191125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0191125ICLECE.pdf"
+  },
+  {
+    "number": "0201125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0201125ICLECE.pdf"
+  },
+  {
+    "number": "0211125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0211125ICLECE.pdf"
+  },
+  {
+    "number": "0221125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0221125ICLECE.pdf"
+  },
+  {
+    "number": "0231125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0231125ICLECE.pdf"
+  },
+  {
+    "number": "0241125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0241125ICLECE.pdf"
+  },
+  {
+    "number": "0881125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0881125ICLECE.pdf"
+  },
+  {
+    "number": "0251125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0251125ICLECE.pdf"
+  },
+  {
+    "number": "0261125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0261125ICLECE.pdf"
+  },
+  {
+    "number": "0271125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0271125ICLECE.pdf"
+  },
+  {
+    "number": "0281125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0281125ICLECE.pdf"
+  },
+  {
+    "number": "0291125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0291125ICLECE.pdf"
+  },
+  {
+    "number": "0301125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0301125ICLECE.pdf"
+  },
+  {
+    "number": "0311125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0311125ICLECE.pdf"
+  },
+  {
+    "number": "0321125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0321125ICLECE.pdf"
+  },
+  {
+    "number": "0331125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0331125ICLECE.pdf"
+  },
+  {
+    "number": "0341125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0341125ICLECE.pdf"
+  },
+  {
+    "number": "0351125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0351125ICLECE.pdf"
+  },
+  {
+    "number": "0891125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0891125ICLECE.pdf"
+  },
+  {
+    "number": "0361125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0361125ICLECE.pdf"
+  },
+  {
+    "number": "0371125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0371125ICLECE.pdf"
+  },
+  {
+    "number": "0381125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0381125ICLECE.pdf"
+  },
+  {
+    "number": "0391125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0391125ICLECE.pdf"
+  },
+  {
+    "number": "0401125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0401125ICLECE.pdf"
+  },
+  {
+    "number": "0411125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0411125ICLECE.pdf"
+  },
+  {
+    "number": "0421125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0421125ICLECE.pdf"
+  },
+  {
+    "number": "0431125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0431125ICLECE.pdf"
+  },
+  {
+    "number": "0441125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0441125ICLECE.pdf"
+  },
+  {
+    "number": "0451125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0451125ICLECE.pdf"
+  },
+  {
+    "number": "0461125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0461125ICLECE.pdf"
+  },
+  {
+    "number": "0471125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0471125ICLECE.pdf"
+  },
+  {
+    "number": "0481125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0481125ICLECE.pdf"
+  },
+  {
+    "number": "0491125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0491125ICLECE.pdf"
+  },
+  {
+    "number": "0501125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0501125ICLECE.pdf"
+  },
+  {
+    "number": "0511125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0511125ICLECE.pdf"
+  },
+  {
+    "number": "0521125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0521125ICLECE.pdf"
+  },
+  {
+    "number": "0631125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0631125ICLECE.pdf"
+  },
+  {
+    "number": "0641125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0641125ICLECE.pdf"
+  },
+  {
+    "number": "0651125ICLECE",
+    "issueDate": "22/11/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al CONGRESO VIRTUAL: LIDERAZGO Y EMPODERAMIENTO EN LA CENTRAL DE ESTERILIZACIÓN, organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/0651125ICLECE.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-045-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-045-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-046-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-046-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-047-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-047-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-048-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-048-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-049-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-049-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-050-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-050-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-051-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-051-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-052-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-052-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-053-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-053-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-054-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-054-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-055-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-055-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-056-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-056-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-057-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-057-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-058-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-058-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-059-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-059-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-060-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-060-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-061-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-061-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-062-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-062-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-063-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-063-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-064-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-064-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-065-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-065-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-066-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-066-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-067-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-067-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-068-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-068-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-069-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-069-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-070-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-070-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-071-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-071-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-072-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-072-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-073-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-073-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-074-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-074-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-075-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-075-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-076-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-076-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-077-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-077-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-078-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-078-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-079-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-079-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-080-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-080-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-081-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-081-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-082-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-082-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-083-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-083-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-084-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-084-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-085-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-085-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-086-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-086-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-087-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-087-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-088-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-088-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-089-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-089-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-090-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-090-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-091-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-091-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-092-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-092-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-093-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-093-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-094-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-094-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-095-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-095-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-096-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-096-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-097-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-097-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-098-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-098-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-099-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-099-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-100-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-100-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-101-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-101-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-102-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-102-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-103-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-103-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-104-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-104-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-105-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-105-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-106-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-106-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-107-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-107-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-108-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-108-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-109-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-109-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-110-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-110-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-111-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-111-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-112-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-112-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-113-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-113-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-114-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-114-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-115-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-115-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-116-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-116-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-117-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-117-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-118-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-118-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-119-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-119-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-120-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-120-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-121-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-121-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-122-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-122-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-123-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-123-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-124-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-124-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-125-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-125-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-126-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-126-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-127-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-127-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-128-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-128-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-129-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-129-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-130-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-130-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-131-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-131-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-132-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-132-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-133-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-133-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-134-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-134-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-135-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-135-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-136-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-136-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-137-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-137-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-138-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-138-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-139-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-139-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-140-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-140-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-141-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-141-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-142-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-142-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-143-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-143-2025-UNSCH-FCSA.pdf"
+  },
+  {
+    "number": "CERTIFICADO-A-144-2025-UNSCH-FCSA",
+    "issueDate": "25/10/2025",
+    "type": "CERTIFICADO",
+    "department": "FACULTAD DE CIENCIAS DE LA SALUD",
+    "description": "Certificado de Asistente al curso: 'Vida Sana, Nutrición Saludable', organizado por la Facultad de Ciencias de la Salud - UNSCH,",
+    "pdfUrl": "/documentos/CERTIFICADO-A-144-2025-UNSCH-FCSA.pdf"
+  },
+  {
     "number": "CONSTANCIA-025-2026-UNSCH-FCSA-D",
     "issueDate": "24/03/2026",
     "type": "CONSTANCIA",

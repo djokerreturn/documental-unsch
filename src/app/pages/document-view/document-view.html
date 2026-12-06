@@ -172,7 +172,7 @@
               </span>
             </div>
 
-            @if (currentDocument.pdfUrl) {
+            @if (pdfAvailability === 'available' && currentDocument.pdfUrl) {
               <a
                 [href]="currentDocument.pdfUrl"
                 target="_blank"
@@ -187,13 +187,19 @@
 
 
           <!-- CONTENIDO PDF -->
-          @if (pdfUrl) {
+          @if (pdfAvailability === 'available' && pdfUrl) {
 
             <iframe
               [src]="pdfUrl"
               [title]="'Vista previa de ' + currentDocument.number"
               class="block h-125 w-full border-0 bg-slate-100 sm:h-150 lg:h-162.5"
             ></iframe>
+
+          } @else if (pdfAvailability === 'checking') {
+
+            <div class="flex min-h-87.5 items-center justify-center bg-slate-50 px-5 py-10 text-center text-sm text-slate-600" role="status">
+              Verificando la disponibilidad del PDF...
+            </div>
 
           } @else {
 
@@ -205,11 +211,17 @@
               </span>
 
               <strong class="text-base font-semibold text-slate-700">
-                PDF aún no disponible
+                {{ pdfAvailability === 'missing' ? 'PDF no disponible' : 'No se pudo verificar el PDF' }}
               </strong>
 
               <p class="mt-2 max-w-sm text-sm leading-relaxed text-slate-500">
-                El registro existe, pero todavía no tiene un archivo PDF asociado.
+                @if (pdfAvailability === 'missing' && currentDocument.pdfUrl) {
+                  No se encontró el archivo PDF solicitado.
+                } @else if (pdfAvailability === 'missing') {
+                  El registro existe, pero todavía no tiene un archivo PDF asociado.
+                } @else {
+                  Intente nuevamente más tarde.
+                }
               </p>
 
             </div>

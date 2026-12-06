@@ -2,6 +2,7 @@ import { Component, inject, input, OnInit } from '@angular/core';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { DialogModule } from '@openng/optimus-ui/dialog';
 import { DocumentFilters, DocumentRecord, DOCUMENTS } from '../../document.model';
+import { checkPdfAvailability, PdfAvailability } from '../../pdf-availability';
 
 @Component({
   selector: 'app-document-list',
@@ -24,6 +25,7 @@ export class DocumentList implements OnInit {
   protected pdfDialogVisible = false;
   protected selectedDocument: DocumentRecord | null = null;
   protected selectedPdfUrl: SafeResourceUrl | null = null;
+  protected selectedPdfAvailability: PdfAvailability = 'checking';
   private readonly documents = DOCUMENTS;
   private previousCriteria = '';
 
@@ -135,20 +137,27 @@ export class DocumentList implements OnInit {
     }
   }
 
-  protected openPdf(document: DocumentRecord): void {
+  protected async openPdf(document: DocumentRecord): Promise<void> {
     if (!document.pdfUrl) {
       return;
     }
 
     this.selectedDocument = document;
     this.selectedPdfUrl = this.sanitizer.bypassSecurityTrustResourceUrl(document.pdfUrl);
+    this.selectedPdfAvailability = 'checking';
     this.pdfDialogVisible = true;
+
+    const availability = await checkPdfAvailability(document.pdfUrl);
+    if (this.selectedDocument === document) {
+      this.selectedPdfAvailability = availability;
+    }
   }
 
   protected closePdfDialog(): void {
     this.pdfDialogVisible = false;
     this.selectedDocument = null;
     this.selectedPdfUrl = null;
+    this.selectedPdfAvailability = 'checking';
   }
 
   private normalize(value: string): string {

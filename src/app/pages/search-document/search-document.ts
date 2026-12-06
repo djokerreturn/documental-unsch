@@ -86,7 +86,7 @@ export class SearchDocument {
       this.messageService.add({
         severity: 'success',
         summary: 'Documento encontrado',
-        detail: `La resolución ${foundDocument.number} fue encontrada. Preparando visualización...`,
+        detail: `El documento ${foundDocument.number} fue encontrado. Preparando visualización...`,
         life: 2500,
       });
       this.changeDetectorRef.markForCheck();

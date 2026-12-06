@@ -23,7 +23,8 @@ export class SearchDocument {
   protected readonly searchForm = new FormGroup({
     number: new FormControl('', { nonNullable: true, validators: [Validators.required] }),
   });
-  protected readonly examples = DOCUMENTS.slice(0, 3).map((document) => document.number);
+  numeroAleatorio: number = this.obtenerAleatorio(0, 390);
+  protected readonly examples = DOCUMENTS.slice(this.numeroAleatorio, this.numeroAleatorio + 3).map((document) => document.number);
   protected feedback: { type: 'error'; message: string } | null = null;
   protected routeDocumentNumber: string | null = null;
 
@@ -34,6 +35,14 @@ export class SearchDocument {
       this.searchForm.controls.number.setValue(routeNumber ?? '');
       this.feedback = null;
     });
+  }
+
+  private obtenerAleatorio(min: number, max: number): number {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+  }
+
+  generarNumero(): void {
+    this.numeroAleatorio = this.obtenerAleatorio(0, 200);
   }
 
   protected get isRouteDocumentNumberInSearch(): boolean {

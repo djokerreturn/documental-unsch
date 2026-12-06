@@ -38,26 +38,26 @@ export class DocumentList implements OnInit {
     this.documents.sort((a, b) => {
       const timeA = this.parseDateToTimestamp(a.issueDate);
       const timeB = this.parseDateToTimestamp(b.issueDate);
-      
+
       // Orden descendente (más reciente primero)
-      return timeB - timeA; 
+      return timeB - timeA;
     });
   }
 
-   private parseDateToTimestamp(dateStr: string | null): number {
+  private parseDateToTimestamp(dateStr: string | null): number {
     if (!dateStr) return 0; // Si es null, va al final de la lista
-    
+
     // Separamos "DD/MM/YYYY"
     const parts = dateStr.split('/');
     if (parts.length === 3) {
       const day = parseInt(parts[0], 10);
       const month = parseInt(parts[1], 10) - 1; // En JS los meses van de 0 a 11
       const year = parseInt(parts[2], 10);
-      
+
       // Retornamos el timestamp numérico
       return new Date(year, month, day).getTime();
     }
-    
+
     return 0; // Fallback en caso de formato extraño
   }
 
